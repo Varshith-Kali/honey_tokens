@@ -1,0 +1,154 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-paper: #F7F6F2;
+  --bg-surface: #EFECE5;
+  --bg-elevated: #FFFFFF;
+  --text-ink: #14171F;
+  --text-muted: #525866;
+  --border-hairline: #E2DDD2;
+  --accent-honey: #C9820A;
+  --accent-honey-soft: #F59E0B;
+  --accent-teal: #0F766E;
+  --accent-red: #E11D48;
+  --terminal-bg: #0F131C;
+  --terminal-text: #F2F0EB;
+}
+
+.dark {
+  --bg-paper: #0B0F17;
+  --bg-surface: #121824;
+  --bg-elevated: #182030;
+  --text-ink: #F3F5F8;
+  --text-muted: #9BA5B8;
+  --border-hairline: #253046;
+  --accent-honey: #F59E0B;
+  --accent-honey-soft: #FBBF24;
+  --accent-teal: #14B8A6;
+  --accent-red: #F43F5E;
+  --terminal-bg: #090C12;
+  --terminal-text: #F3F5F8;
+}
+
+/* Generous, crisp typography scaling across phones, laptops, monitors, and 4K TVs */
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (min-width: 1280px) {
+  html {
+    font-size: 16.5px;
+  }
+}
+
+@media (min-width: 1920px) {
+  html {
+    font-size: 18px;
+  }
+}
+
+@media (min-width: 2560px) {
+  html {
+    font-size: 20px;
+  }
+}
+
+@media (min-width: 3440px) {
+  html {
+    font-size: 22px;
+  }
+}
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-paper);
+    color: var(--text-ink);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.005em;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: 'Fraunces', Georgia, serif;
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .font-mono-code {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Crisp keyboard & TV D-pad focus rings */
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  [role="button"]:focus-visible {
+    outline: 2px solid var(--accent-honey);
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle horizontal scrollbar hiding for touch carousels/timelines */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Crisp FinTech architectural isometric blueprint canvas with subtle studio lighting */
+.isometric-stage-bg {
+  background-color: #EDF3F4;
+  background-image:
+    radial-gradient(ellipse 75% 60% at 50% 48%, rgba(255, 255, 255, 0.78) 0%, rgba(15, 118, 110, 0.05) 55%, transparent 85%),
+    linear-gradient(30deg, rgba(15, 118, 110, 0.075) 1px, transparent 1px),
+    linear-gradient(150deg, rgba(15, 118, 110, 0.075) 1px, transparent 1px);
+  background-size: 100% 100%, 44px 25.4px, 44px 25.4px;
+}
+
+.dark .isometric-stage-bg {
+  background-color: #0F1522;
+  background-image:
+    radial-gradient(ellipse 75% 60% at 50% 48%, rgba(245, 158, 11, 0.07) 0%, rgba(20, 184, 166, 0.05) 55%, transparent 85%),
+    linear-gradient(30deg, rgba(148, 163, 184, 0.085) 1px, transparent 1px),
+    linear-gradient(150deg, rgba(148, 163, 184, 0.085) 1px, transparent 1px);
+  background-size: 100% 100%, 44px 25.4px, 44px 25.4px;
+}
+
+/* Soft semantic surface tints (restrained 10% accent budget) */
+.honey-gradient-card {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.12) 0%, rgba(217, 119, 6, 0.04) 100%);
+}
+
+.teal-gradient-card {
+  background: linear-gradient(135deg, rgba(15, 118, 110, 0.12) 0%, rgba(20, 184, 166, 0.04) 100%);
+}
+
+.crimson-gradient-card {
+  background: linear-gradient(135deg, rgba(225, 29, 72, 0.12) 0%, rgba(244, 63, 94, 0.04) 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}

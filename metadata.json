@@ -1,0 +1,6 @@
+{
+  "name": "Honeytoken Lab — Learn How Honeytokens Catch Rogue AI Agents",
+  "description": "An interactive course on honeytokens — the tiny tripwires that detect, and now stop, AI agents that go where they shouldn't.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
