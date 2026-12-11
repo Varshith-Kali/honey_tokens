@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://<user>.github.io/<repo>/sitemap.xml
+Sitemap: https://varshith-kali.github.io/honey_tokens/sitemap.xml
