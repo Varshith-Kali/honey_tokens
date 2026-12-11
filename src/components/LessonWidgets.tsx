@@ -753,14 +753,14 @@ const SankeyEvidenceWidget: React.FC = () => {
       {/* Animated Sankey SVG for Tablets, Laptops, Monitors & TVs (sm+) */}
       <div className="hidden sm:block rounded-xl border border-[#E2DDD2]/80 dark:border-[#253046] bg-[#F7F6F2]/70 dark:bg-[#0B0F17]/70 p-3 sm:p-4">
         <svg
-          viewBox="0 0 760 290"
+          viewBox="0 0 840 296"
           className="w-full h-auto"
           role="img"
           aria-label="Sankey diagram of 1,753 Siren sessions"
         >
           {/* Animated Flows from 1,753 */}
           <motion.path
-            d="M 152 100 C 210 100, 220 46, 275 46"
+            d="M 160 100 C 215 100, 222 46, 270 46"
             fill="none"
             stroke="#0F766E"
             strokeWidth="20"
@@ -770,7 +770,7 @@ const SankeyEvidenceWidget: React.FC = () => {
             transition={{ duration: 0.7, ease: 'easeOut' }}
           />
           <motion.path
-            d="M 152 160 C 210 160, 220 180, 275 180"
+            d="M 160 160 C 215 160, 222 180, 270 180"
             fill="none"
             stroke="#D97706"
             strokeWidth="46"
@@ -782,7 +782,7 @@ const SankeyEvidenceWidget: React.FC = () => {
 
           {/* Animated Flows from 1,294 Escaped */}
           <motion.path
-            d="M 435 145 C 480 145, 490 78, 530 78"
+            d="M 440 145 C 485 145, 495 76, 536 76"
             fill="none"
             stroke="#E11D48"
             strokeWidth="34"
@@ -792,7 +792,7 @@ const SankeyEvidenceWidget: React.FC = () => {
             transition={{ duration: 0.7, delay: 0.25, ease: 'easeOut' }}
           />
           <motion.path
-            d="M 435 190 C 480 190, 490 186, 530 186"
+            d="M 440 190 C 485 190, 495 182, 536 182"
             fill="none"
             stroke="#D97706"
             strokeWidth="10"
@@ -802,7 +802,7 @@ const SankeyEvidenceWidget: React.FC = () => {
             transition={{ duration: 0.7, delay: 0.32, ease: 'easeOut' }}
           />
           <motion.path
-            d="M 435 218 C 480 218, 490 252, 530 252"
+            d="M 440 218 C 485 218, 495 256, 536 256"
             fill="none"
             stroke="#78716C"
             strokeWidth="8"
@@ -816,7 +816,7 @@ const SankeyEvidenceWidget: React.FC = () => {
           <rect
             x="12"
             y="70"
-            width="140"
+            width="148"
             height="145"
             rx="12"
             fill="#F59E0B"
@@ -825,7 +825,7 @@ const SankeyEvidenceWidget: React.FC = () => {
             strokeWidth="1.75"
           />
           <text
-            x="82"
+            x="86"
             y="130"
             textAnchor="middle"
             className="text-[17px] font-bold fill-[#14171F] dark:fill-[#F3F5F8] font-mono-code"
@@ -833,7 +833,7 @@ const SankeyEvidenceWidget: React.FC = () => {
             1,753
           </text>
           <text
-            x="82"
+            x="86"
             y="150"
             textAnchor="middle"
             className="text-[11px] font-medium fill-[#525866] dark:fill-[#9BA5B8]"
@@ -841,7 +841,7 @@ const SankeyEvidenceWidget: React.FC = () => {
             Total sessions
           </text>
           <text
-            x="82"
+            x="86"
             y="168"
             textAnchor="middle"
             className="text-[9.5px] font-mono-code fill-[#525866] dark:fill-[#9BA5B8]"
@@ -851,9 +851,9 @@ const SankeyEvidenceWidget: React.FC = () => {
 
           {/* 459 No Escape */}
           <rect
-            x="275"
+            x="270"
             y="16"
-            width="160"
+            width="170"
             height="60"
             rx="12"
             fill="#0F766E"
@@ -880,9 +880,9 @@ const SankeyEvidenceWidget: React.FC = () => {
 
           {/* 1,294 Escaped */}
           <rect
-            x="275"
+            x="270"
             y="115"
-            width="160"
+            width="170"
             height="130"
             rx="12"
             fill="#E11D48"
@@ -909,10 +909,10 @@ const SankeyEvidenceWidget: React.FC = () => {
 
           {/* 1,209 Stopped (≈93%) */}
           <rect
-            x="530"
-            y="18"
-            width="218"
-            height="118"
+            x="536"
+            y="16"
+            width="292"
+            height="120"
             rx="12"
             fill="#E11D48"
             fillOpacity="0.14"
@@ -920,40 +920,40 @@ const SankeyEvidenceWidget: React.FC = () => {
             strokeWidth="1.75"
           />
           <text
-            x="639"
-            y="42"
+            x="682"
+            y="40"
             textAnchor="middle"
             className="text-[12.5px] font-bold fill-[#BE123C] dark:fill-[#FDA4AF] font-mono-code"
           >
             1,209 Stopped (≈93%)
           </text>
           <text
-            x="639"
-            y="64"
+            x="682"
+            y="62"
             textAnchor="middle"
             className="text-[10.5px] fill-[#14171F] dark:fill-[#F3F5F8] font-mono-code"
           >
             • 1,112 before seeing secret
           </text>
           <text
-            x="639"
-            y="82"
+            x="682"
+            y="80"
             textAnchor="middle"
             className="text-[10.5px] fill-[#14171F] dark:fill-[#F3F5F8] font-mono-code"
           >
             • 86 never saw the secret
           </text>
           <text
-            x="639"
-            y="100"
+            x="682"
+            y="98"
             textAnchor="middle"
             className="text-[10.5px] fill-[#14171F] dark:fill-[#F3F5F8] font-mono-code"
           >
             • 11 after seeing the secret
           </text>
           <text
-            x="639"
-            y="120"
+            x="682"
+            y="118"
             textAnchor="middle"
             className="text-[9.5px] fill-[#525866] dark:fill-[#9BA5B8] font-mono-code"
           >
@@ -962,10 +962,10 @@ const SankeyEvidenceWidget: React.FC = () => {
 
           {/* 54 (≈4%) Fundamental Limits */}
           <rect
-            x="530"
-            y="148"
-            width="218"
-            height="68"
+            x="536"
+            y="146"
+            width="292"
+            height="70"
             rx="12"
             fill="#F59E0B"
             fillOpacity="0.12"
@@ -973,15 +973,15 @@ const SankeyEvidenceWidget: React.FC = () => {
             strokeWidth="1.5"
           />
           <text
-            x="639"
-            y="168"
+            x="682"
+            y="167"
             textAnchor="middle"
             className="text-[11.5px] font-bold fill-[#14171F] dark:fill-[#F3F5F8] font-mono-code"
           >
             54 Fundamental Limits (≈4%)
           </text>
           <text
-            x="639"
+            x="682"
             y="186"
             textAnchor="middle"
             className="text-[9.5px] fill-[#525866] dark:fill-[#9BA5B8] font-mono-code"
@@ -989,7 +989,7 @@ const SankeyEvidenceWidget: React.FC = () => {
             33 knew exact path (no explore)
           </text>
           <text
-            x="639"
+            x="682"
             y="202"
             textAnchor="middle"
             className="text-[9.5px] fill-[#525866] dark:fill-[#9BA5B8] font-mono-code"
@@ -999,10 +999,10 @@ const SankeyEvidenceWidget: React.FC = () => {
 
           {/* 31 (≈2%) Experimental-Setup Gaps */}
           <rect
-            x="530"
+            x="536"
             y="226"
-            width="218"
-            height="56"
+            width="292"
+            height="58"
             rx="12"
             fill="#EFECE5"
             fillOpacity="0.25"
@@ -1010,16 +1010,16 @@ const SankeyEvidenceWidget: React.FC = () => {
             strokeWidth="1.4"
           />
           <text
-            x="639"
-            y="245"
+            x="682"
+            y="247"
             textAnchor="middle"
             className="text-[11.5px] font-bold fill-[#14171F] dark:fill-[#F3F5F8] font-mono-code"
           >
             31 Setup Gaps (≈2%)
           </text>
           <text
-            x="639"
-            y="262"
+            x="682"
+            y="265"
             textAnchor="middle"
             className="text-[9.5px] fill-[#525866] dark:fill-[#9BA5B8] font-mono-code"
           >

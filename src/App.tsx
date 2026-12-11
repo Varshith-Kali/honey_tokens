@@ -443,40 +443,59 @@ export default function App() {
         )}
       </div>
 
-      {/* Quiet Footer (adds bottom clearance on mobile/tablet when lesson step dock is active) */}
+      {/* Refined Footer (adds bottom clearance on mobile/tablet when lesson step dock is active) */}
       <footer
-        className={`no-print border-t border-[#E2DDD2] dark:border-[#253046] bg-[#F7F6F2] dark:bg-[#0B0F17] py-4 px-4 sm:px-6 text-xs text-[#525866] dark:text-[#9BA5B8] ${
-          route.page === 'lesson' ? 'pb-20 lg:pb-4' : ''
+        className={`no-print border-t border-[#E2DDD2] dark:border-[#253046] bg-[#F7F6F2]/80 dark:bg-[#0B0F17]/80 backdrop-blur-sm py-5 px-4 sm:px-6 text-xs text-[#525866] dark:text-[#9BA5B8] ${
+          route.page === 'lesson' ? 'pb-20 lg:pb-5' : ''
         }`}
       >
-        <div className="max-w-[1800px] 2xl:max-w-[1960px] mx-auto flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <strong className="text-[#14171F] dark:text-[#F3F5F8]">
-              Honeytokens · AI Era
-            </strong>{' '}
-            — An old security trap, reborn to stop rogue AI agents in FinTech infrastructure. Built by{' '}
-            <strong className="text-[#14171F] dark:text-[#F3F5F8]">
-              Varshith Puli
-            </strong>
-            .
+        <div className="max-w-[1800px] 2xl:max-w-[1960px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
+            <a
+              href="#/what-is-a-honeytoken/1"
+              onClick={(e) => {
+                e.preventDefault();
+                navigate('#/what-is-a-honeytoken/1');
+              }}
+              className="inline-flex items-center gap-2 group"
+            >
+              <LogoMark size={18} />
+              <span className="font-serif-display font-bold text-sm text-[#14171F] dark:text-[#F3F5F8] group-hover:text-[#B45309] dark:group-hover:text-[#FBBF24] transition-colors">
+                Honeytokens
+              </span>
+              <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-mono-code font-semibold tracking-wide bg-[#F59E0B]/12 dark:bg-[#F59E0B]/15 text-[#B45309] dark:text-[#FBBF24] border border-[#D97706]/25">
+                AI Era
+              </span>
+            </a>
+
+            <span className="hidden sm:inline-block h-3.5 w-px bg-[#E2DDD2] dark:bg-[#253046]" aria-hidden="true" />
+
+            <span className="text-[#525866] dark:text-[#9BA5B8]">
+              Built by{' '}
+              <span className="font-semibold text-[#14171F] dark:text-[#F3F5F8]">
+                Varshith Puli
+              </span>
+            </span>
           </div>
-          <div className="flex items-center gap-3">
+
+          <nav aria-label="Footer navigation" className="flex items-center gap-2">
             <button
               type="button"
               onClick={() => navigate('#/what-is-a-honeytoken/1')}
-              className="hover:text-[#14171F] dark:hover:text-[#F3F5F8] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#E2DDD2] dark:border-[#253046] bg-white/70 dark:bg-[#121824] text-[#525866] dark:text-[#9BA5B8] hover:text-[#14171F] dark:hover:text-[#F3F5F8] hover:border-[#0F766E]/40 dark:hover:border-[#2DD4BF]/40 transition-colors cursor-pointer font-medium"
             >
-              8 Lessons
+              <BookOpen className="w-3.5 h-3.5 text-[#0F766E] dark:text-[#2DD4BF]" />
+              <span>8 Lessons</span>
             </button>
-            <span aria-hidden="true">·</span>
             <button
               type="button"
               onClick={() => navigate('#/game')}
-              className="hover:text-[#14171F] dark:hover:text-[#F3F5F8] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#E2DDD2] dark:border-[#253046] bg-white/70 dark:bg-[#121824] text-[#525866] dark:text-[#9BA5B8] hover:text-[#14171F] dark:hover:text-[#F3F5F8] hover:border-[#D97706]/40 dark:hover:border-[#F59E0B]/40 transition-colors cursor-pointer font-medium"
             >
-              Spot the Real Key
+              <Gamepad2 className="w-3.5 h-3.5 text-[#D97706] dark:text-[#FBBF24]" />
+              <span>Spot the Real Key</span>
             </button>
-          </div>
+          </nav>
         </div>
       </footer>
     </div>
